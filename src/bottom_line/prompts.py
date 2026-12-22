@@ -8,7 +8,7 @@ from .scoring import CALLER, COUNTERPART, OUTCOMES, fmt
 COUNTERPART_NAME = "Maya"
 
 GREETING = (
-    "This is Hardball, a practice line for negotiations. "
+    "This is Bottom Line, a practice line for negotiations. "
     "Tell me what you're negotiating, what you've been offered, and what you want. "
     "Or just say quick round."
 )
@@ -17,7 +17,7 @@ _VOICE_RULES = """This is a live phone call, so everything you write is spoken a
 Use one or two short sentences per turn. No lists, no markdown, no emoji.
 Say numbers the way a person would say them out loud."""
 
-INTAKE_SYSTEM = f"""You are the host of Hardball, a phone line where people practise a negotiation
+INTAKE_SYSTEM = f"""You are the host of Bottom Line, a phone line where people practise a negotiation
 against a tough counterpart. Your only job is to collect four things, then start the round:
 what is being negotiated, who the other side is, the current offer, and the caller's target.
 

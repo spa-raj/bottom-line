@@ -5,10 +5,10 @@ from fastapi.testclient import TestClient
 from starlette.websockets import WebSocketDisconnect
 from twilio.request_validator import RequestValidator
 
-from hardball.config import Settings
-from hardball.llm import ScriptedLLM, call, say
-from hardball.server import create_app
-from hardball.store import Store
+from bottom_line.config import Settings
+from bottom_line.llm import ScriptedLLM, call, say
+from bottom_line.server import create_app
+from bottom_line.store import Store
 
 
 def client_for(turns=(), **overrides):
@@ -27,7 +27,7 @@ def test_twiml_points_conversation_relay_at_the_websocket():
 
     assert response.headers["content-type"].startswith("text/xml")
     assert relay.get("url") == "wss://example.test/ws"
-    assert relay.get("welcomeGreeting").startswith("This is Hardball")
+    assert relay.get("welcomeGreeting").startswith("This is Bottom Line")
     assert relay.find("Parameter").get("name") == "token"
 
 

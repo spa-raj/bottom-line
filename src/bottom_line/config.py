@@ -16,7 +16,7 @@ class Settings:
     tts_provider: str = "ElevenLabs"
     host_voice: str = "UgBBYS2sOqTuMpoF3BR0"
     counterpart_voice: str = "FGY2WhTYpPnrIDTdsKH5"
-    db_path: str = "hardball.db"
+    db_path: str = "bottom_line.db"
     caller_salt: str = "change-me"
     port: int = 8080
 

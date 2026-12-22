@@ -19,7 +19,7 @@ from .llm import LLM, AnthropicLLM
 from .session import CallSession
 from .store import Store
 
-log = logging.getLogger("hardball")
+log = logging.getLogger("bottom_line")
 TOKEN_TTL_SECONDS = 60
 
 
@@ -58,7 +58,7 @@ def build_twiml(settings: Settings, token: str) -> str:
 
 
 def create_app(settings: Settings, llm: LLM, store: Store) -> FastAPI:
-    app = FastAPI(title="Hardball")
+    app = FastAPI(title="Bottom Line")
     tokens = Tokens()
 
     @app.get("/health")
@@ -130,7 +130,7 @@ def create_app(settings: Settings, llm: LLM, store: Store) -> FastAPI:
 
 
 def create_default_app() -> FastAPI:
-    """Factory for uvicorn: ``uvicorn hardball.server:create_default_app --factory``."""
+    """Factory for uvicorn: ``uvicorn bottom_line.server:create_default_app --factory``."""
     from dotenv import load_dotenv
 
     load_dotenv()

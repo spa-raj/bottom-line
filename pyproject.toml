@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "hardball"
+name = "bottom-line"
 version = "0.1.0"
 description = "A phone line where you practise negotiating against a counterpart with a hidden limit."
 readme = "README.md"

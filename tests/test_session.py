@@ -1,10 +1,10 @@
 import asyncio
 import random
 
-from hardball.config import Settings
-from hardball.llm import ScriptedLLM, call, say
-from hardball.session import CallSession, Phase
-from hardball.store import Store
+from bottom_line.config import Settings
+from bottom_line.llm import ScriptedLLM, call, say
+from bottom_line.session import CallSession, Phase
+from bottom_line.store import Store
 
 QUICK = dict(subject="salary", counterpart="hiring manager", unit="thousand dollars a year",
              current_offer=120, target=150)

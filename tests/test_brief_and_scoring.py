@@ -1,7 +1,7 @@
 import random
 
-from hardball.brief import Scenario, build_brief
-from hardball.scoring import CALLER, CALLER_WALKED, COUNTERPART, DEAL, Offer, score, spoken_debrief
+from bottom_line.brief import Scenario, build_brief
+from bottom_line.scoring import CALLER, CALLER_WALKED, COUNTERPART, DEAL, Offer, score, spoken_debrief
 
 SALARY = Scenario("salary", "hiring manager", "lakh a year", current_offer=18, target=24)
 RENT = Scenario("rent", "landlord", "thousand a month", current_offer=30, target=25)

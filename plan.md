@@ -1,4 +1,4 @@
-# Hardball: build plan
+# Bottom Line: build plan
 
 Entry for the Twilio Voice AI Hackathon, Track 2 (Voice-First NPC).
 Deadline: 26 Jan 2027, 6:30 am IST. Target submission: 24 Jan.
