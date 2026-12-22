@@ -58,8 +58,8 @@ def test_timid_first_ask_is_called_out():
     assert any("first ask" in tip for tip in result.tips)
 
 
-def test_debrief_reveals_the_limit():
+def test_debrief_reveals_the_bottom_line():
     brief = build_brief(SALARY, random.Random(3))
     result = score(brief, [Offer(COUNTERPART, 18), Offer(CALLER, 19)], DEAL, 19)
     speech = spoken_debrief(result, "lakh a year", "Maya")
-    assert f"{brief.limit:g} lakh a year" in speech and "left" in speech
+    assert f"Maya's bottom line was {brief.limit:g} lakh a year" in speech and "left" in speech

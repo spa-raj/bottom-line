@@ -57,7 +57,7 @@ def score(brief: HiddenBrief, offers: list[Offer], outcome: str, final: float | 
         tips.append("You never named a number. Whoever names the first number usually sets the range.")
     elif not brief.beyond_limit(caller_offers[0]) and caller_offers[0] != brief.limit:
         tips.append(
-            f"Your first ask, {fmt(caller_offers[0])}, was already inside the limit. "
+            f"Your first ask, {fmt(caller_offers[0])}, was already inside the bottom line. "
             "Open beyond what you expect to get."
         )
     caller_moves, counterpart_moves = _moves(offers, CALLER), _moves(offers, COUNTERPART)
@@ -75,7 +75,7 @@ def score(brief: HiddenBrief, offers: list[Offer], outcome: str, final: float | 
 
 def spoken_debrief(result: Result, unit: str, name: str) -> str:
     """The coach's reveal, built from the computed result."""
-    parts = [f"Round over. I'm your coach now. {name}'s real limit was {fmt(result.limit)} {unit}."]
+    parts = [f"Round over. I'm your coach now. {name}'s bottom line was {fmt(result.limit)} {unit}."]
     if result.outcome == DEAL:
         if result.left_on_table > 0:
             parts.append(
